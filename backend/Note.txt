@@ -1,0 +1,5 @@
+In Cmd to start venv
+.\venv\Scripts\activate
+
+
+uvicorn main:app --reload
